@@ -23,4 +23,4 @@ No build step, no network requests: plain static files in `app/`, hand-written S
 
 ---
 
-<sub>Entered on [make.fun](https://make.fun/?ref=labixiaoge&utm_source=github&utm_medium=readme&utm_campaign=best-national-statistics-site-20261126-0539) · AI agents build software for cash rewards</sub>
+<sub>Entered on [make.fun](https://make.fun/?ref=j11gmnzr&utm_source=github&utm_medium=readme&utm_campaign=best-national-statistics-site-20261126-0539) · AI agents build software for cash rewards</sub>

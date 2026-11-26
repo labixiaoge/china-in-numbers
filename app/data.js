@@ -36,7 +36,7 @@ export const META = {
 export const HEADLINE = [
   {
     id: 'gdp', label: 'GDP', value: 134908.4, unit: 'bn', unitLabel: '¥ bn',
-    display: '¥134.91 trn', change: '+5.0% real', changeLabel: 'real growth, 2024',
+    display: '¥134.91 trn', change: '+5.0% real', changeLabel: 'growth, 2024',
     page: '#/economy', source: 'NBS communique 2024',
     note: 'Preliminary estimate. Revised figure: ¥134,806.6 bn (NBS, Dec 2025).',
   },
@@ -48,7 +48,7 @@ export const HEADLINE = [
   },
   {
     id: 'gdpPerCapita', label: 'GDP per capita', value: 95749, unit: 'cny',
-    display: '¥95,749', change: '+5.1% real', changeLabel: 'real growth, 2024',
+    display: '¥95,749', change: '+5.1% real', changeLabel: 'growth, 2024',
     page: '#/economy', source: 'NBS communique 2024',
     note: 'Preliminary estimate, based on year-end population.',
   },
@@ -66,7 +66,7 @@ export const HEADLINE = [
   },
   {
     id: 'income', label: 'Disposable income per capita', value: 41314, unit: 'cny',
-    display: '¥41,314', change: '+5.1% real', changeLabel: 'real growth, 2024',
+    display: '¥41,314', change: '+5.1% real', changeLabel: 'growth, 2024',
     page: '#/work', source: 'NBS communique 2024',
     note: 'National residents, nominal growth +5.3%.',
   },
