@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="China in Numbers — China’s 2024 statistics, explained: population, GDP, work and income, and how China compares with the world’s other large economies. Every figure names its source.">
+<title>China in Numbers — China’s 2024 statistics, explained</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="#/">
+      <span class="brand-mark">China in <span class="accent">Numbers</span></span>
+      <span class="brand-year">2024</span>
+    </a>
+    <button id="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">☰ Menu</button>
+    <nav id="site-nav" aria-label="Main navigation">
+      <a class="nav-link" href="#/">Overview</a>
+      <a class="nav-link" href="#/population">People</a>
+      <a class="nav-link" href="#/economy">Economy</a>
+      <a class="nav-link" href="#/work">Work &amp; income</a>
+      <a class="nav-link" href="#/compare">World comparison</a>
+      <a class="nav-link" href="#/sources">Sources</a>
+    </nav>
+    <div class="header-tools">
+      <div class="search">
+        <label class="visually-hidden" for="site-search">Search indicators</label>
+        <input id="site-search" type="search" placeholder="Search indicators — try “PPP”" autocomplete="off" aria-controls="search-results">
+        <ul id="search-results" class="search-results" hidden></ul>
+      </div>
+      <div class="currency" role="group" aria-label="Currency">
+        <button type="button" data-currency="CNY" class="active" aria-pressed="true">¥ CNY</button>
+        <button type="button" data-currency="USD" aria-pressed="false">$ USD</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="app" aria-live="polite"></main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <p><strong>China in Numbers</strong> — an independent presentation of published statistics.
+    China figures: National Bureau of Statistics of China, Statistical Communiqué 2024 (28 Feb 2025).
+    Comparisons: World Bank, World Development Indicators, 2024. Money conversions use the 2024
+    annual average rate of ¥7.12 per US$.</p>
+    <p>Not affiliated with, or endorsed by, the National Bureau of Statistics of China or the World Bank.
+    No data leaves your browser: this site makes no network requests at all.</p>
+  </div>
+</footer>
+
+<script type="module" src="main.js"></script>
+</body>
+</html>
